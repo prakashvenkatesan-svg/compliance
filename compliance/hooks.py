@@ -250,3 +250,9 @@ app_license = "mit"
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
 
+# --- EXPORT FIXTURES CONFIGURATION ---
+fixtures = [
+    {"dt": "DocType", "filters": [["name", "=", "Compliance Task"]]},
+    {"dt": "Client Script", "filters": [["name", "=", "Compliance Task Form Logic"]]},
+    {"dt": "Server Script", "filters": [["name", "=", "Compliance Reminder Scheduler"]]}
+]
